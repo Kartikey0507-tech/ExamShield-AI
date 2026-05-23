@@ -1,0 +1,81 @@
+[
+  {
+    "id": "SET-A",
+    "title": "Paper Set A",
+    "status": "safe",
+    "questions": [
+      "Explain the process of photosynthesis.",
+      "Define chlorophyll and its role in plants.",
+      "What is the function of stomata?",
+      "Explain the water cycle with examples.",
+      "Write short notes on renewable energy sources."
+    ]
+  },
+  {
+    "id": "SET-B",
+    "title": "Paper Set B",
+    "status": "safe",
+    "questions": [
+      "What is Newton's first law of motion?",
+      "Explain force and acceleration with examples.",
+      "Define inertia.",
+      "What is the difference between mass and weight?",
+      "Explain gravitational force."
+    ]
+  },
+  {
+    "id": "SET-C",
+    "title": "Paper Set C",
+    "status": "safe",
+    "questions": [
+      "Define democracy.",
+      "Explain the importance of voting.",
+      "What are fundamental rights?",
+      "Write about the Indian Constitution.",
+      "Explain the role of Parliament in India."
+    ]
+  },
+  {
+    "id": "SET-D",
+    "title": "Paper Set D",
+    "status": "selected",
+    "questions": [
+      "What is a computer network?",
+      "Explain the difference between LAN and WAN.",
+      "Define cybersecurity.",
+      "What is phishing?",
+      "Explain the importance of strong passwords."
+    ]
+  },
+  {
+    "id": "SET-E",
+    "title": "Paper Set E",
+    "status": "blocked",
+    "questions": [
+      "Define artificial intelligence.",
+      "What is machine learning?",
+      "Explain supervised learning with an example.",
+      "What is data preprocessing?",
+      "Write short notes on neural networks."
+    ]
+  },
+  {
+    "id": "SET-F",
+    "title": "Paper Set F",
+    "status": "safe",
+    "questions": [
+      "Define database.",
+      "What is SQL?",
+      "Explain primary key.",
+      "What is normalization?"
+    ]
+  },
+  {
+    "id": "SET-G",
+    "title": "Paper Set G",
+    "status": "safe",
+    "questions": [
+      "What is AI?"
+    ]
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "CENTER-001",
+    "name": "Patna Exam Center",
+    "watermark": "WM-PATNA-001"
+  },
+  {
+    "id": "CENTER-002",
+    "name": "Delhi Exam Center",
+    "watermark": "WM-DELHI-002"
+  },
+  {
+    "id": "CENTER-003",
+    "name": "Kolkata Exam Center",
+    "watermark": "WM-KOLKATA-003"
+  }
+]

@@ -1,0 +1,77 @@
+.main {
+    background-color: #0f172a;
+}
+
+h1, h2, h3 {
+    color: #f8fafc;
+}
+
+.stCaption, p, label {
+    color: #cbd5e1 !important;
+}
+
+div[data-testid="stMetric"] {
+    background-color: #111827;
+    border: 1px solid #334155;
+    padding: 18px;
+    border-radius: 10px;
+}
+
+div[data-testid="stMetricLabel"] {
+    color: #94a3b8;
+}
+
+div[data-testid="stMetricValue"] {
+    color: #f8fafc;
+}
+
+.status-safe {
+    background-color: #064e3b;
+    color: #d1fae5;
+    padding: 6px 12px;
+    border-radius: 999px;
+    font-weight: 700;
+}
+
+.status-blocked {
+    background-color: #7f1d1d;
+    color: #fee2e2;
+    padding: 6px 12px;
+    border-radius: 999px;
+    font-weight: 700;
+}
+
+.status-selected {
+    background-color: #1e3a8a;
+    color: #dbeafe;
+    padding: 6px 12px;
+    border-radius: 999px;
+    font-weight: 700;
+}
+
+.info-card {
+    background-color: #111827;
+    border: 1px solid #334155;
+    padding: 18px;
+    border-radius: 10px;
+    margin-bottom: 14px;
+}
+
+.info-card-title {
+    color: #f8fafc;
+    font-size: 24px;
+    font-weight: 800;
+    margin-bottom: 6px;
+}
+
+.info-card-text {
+    color: #cbd5e1;
+    font-size: 15px;
+}
+
+.footer {
+    color: #94a3b8;
+    text-align: center;
+    padding: 24px 0 10px 0;
+    font-size: 13px;
+}
